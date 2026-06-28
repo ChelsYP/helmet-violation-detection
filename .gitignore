@@ -216,3 +216,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset
+data/train/
+data/valid/
+data/test/
+
+# Training results
+runs/
+
+# Python
+__pycache__/
+*.pt
+*.onnx
+.env
+
+# Roboflow API key
+*.yaml.local
